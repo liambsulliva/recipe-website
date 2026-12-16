@@ -36,24 +36,21 @@ Check out the [Demo](https://recipes.liambsullivan.com), hosted on Vercel.
 
 ## 📄 Adding a recipe
 
-Adding a post is as simple as adding a .md or .mdx file to the blog folder at the path **src/content/...**. The filename will be used to create the slug/URL of the page.
+Add a `.md` file to `src/content/carbs`, `src/content/fats` or `src/content/proteins`. The folder sets the section the recipe appears in, and the filename becomes the page's URL.
 
 ## Required properties:
 
-- Layout
-- Title
-- Description
-- Image (Post Banner)
+- `title`
+- `description`
+- `img`: the URL of the banner image
 
-These properties must be included in the frontmatter of the `.md` file. If not, unexpected behavior may occur.
+Put all three in the frontmatter of the `.md` file. The build fails if one is missing.
 
 ## 🧞 Commands
 
 All commands are run from the root of the project, from a terminal:
 
-- `astro dev`: Starts the development server and watches for changes.
-- `astro build`: Builds the project for production.
-- `astro preview`: Previews the production build locally.
-- `astro deploy`: Deploys the project to a hosting provider.
-
-Make sure to install the Astro CLI by running `npm install astro`.
+- `npm install`: Installs the dependencies. The project targets Node 24.
+- `npm run dev`: Starts the development server and watches for changes.
+- `npm run build`: Type-checks the project and builds it for production.
+- `npm run preview`: Previews the production build locally.
